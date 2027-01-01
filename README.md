@@ -1,3 +1,4 @@
 # practice
 I am practicing for the first time in github
-In github I created my-first-branch so I am exicted
+In github I created my-first-branch so I am excited
+It's a good day
